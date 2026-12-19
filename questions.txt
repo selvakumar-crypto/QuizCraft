@@ -1,0 +1,11 @@
+
+What is the capital of India?|New Delhi
+Which language is used for AI?|Python
+What does CPU stand for?|Central Processing Unit
+What is the extension of Python files?|.py
+Which company developed Java?|Sun Microsystems
+What does HTML stand for?|HyperText Markup Language
+What is 5 + 5?|10
+Which keyword is used to define a function in Python?|def
+What does RAM stand for?|Random Access Memory
+Which data type stores True or False?|bool
